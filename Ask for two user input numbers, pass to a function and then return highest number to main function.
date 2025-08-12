@@ -1,0 +1,35 @@
+//Ask for two user input numbers, pass to a function and then return highest number to main function. 
+
+#include <math.h>
+#include <stdio.h>
+
+void check(int a, int b){
+   
+    if (a>b){
+        printf("A>B");
+    }
+    else if (b>a){
+        printf("B>A");
+    }
+    else
+    printf("A=B");
+}
+    
+
+
+int main()
+
+{
+    int a;
+int b;
+    printf("Enter input a: ");
+    scanf ("%d",&a);
+
+     printf("Enter input b: ");
+    scanf ("%d",&b);
+    
+    check(a,b);
+
+    return 0;
+}
+
